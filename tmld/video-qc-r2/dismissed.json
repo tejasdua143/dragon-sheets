@@ -46,5 +46,75 @@
  "29904eb13c": {
   "ep": 2,
   "title": "Siri's tooth looks pointed"
+ },
+ "e168607093": {
+  "ep": 1,
+  "title": "Wings (Siri's mother): Mother in the forest",
+  "carried": true
+ },
+ "cf230e0ca7": {
+  "ep": 1,
+  "title": "Maeve has fangs",
+  "migrated_from": "113f3f1ced"
+ },
+ "6c0c89dcec": {
+  "ep": 1,
+  "title": "Siri's eyes glow",
+  "migrated_from": "8c8a5269c0"
+ },
+ "ac3fb74540": {
+  "ep": 1,
+  "title": "Maeve and Siri look about to kiss",
+  "migrated_from": "7d0fa3e6fd"
+ },
+ "40724e9f34": {
+  "ep": 1,
+  "title": "No glass breaks, and the tower window shows bright snow",
+  "migrated_from": "3f8e62052d"
+ },
+ "efbf92182a": {
+  "ep": 2,
+  "title": "Siri's tooth looks pointed",
+  "migrated_from": "29904eb13c"
+ },
+ "c6fe9c213b": {
+  "ep": 2,
+  "title": "Maeve's face changes",
+  "migrated_from": "920bc229a9"
+ },
+ "8419795018": {
+  "ep": 2,
+  "title": "Siri's wings are missing until the reveal line",
+  "migrated_from": "71ff0c4916"
+ },
+ "20f2857d71": {
+  "ep": 2,
+  "title": "Siri's eyes glow",
+  "migrated_from": "039872e7b5"
+ },
+ "1a0b79d955": {
+  "ep": 2,
+  "title": "Fresh bleeding cuts after the moon healed her",
+  "migrated_from": "ff1be70744"
+ },
+ "9374602eb8": {
+  "ep": 3,
+  "title": "Siri's eyes glow",
+  "migrated_from": "ecc7f8442c"
+ },
+ "v135af92e3": {
+  "ep": 1,
+  "title": "wings: Mother in the forest",
+  "carried": true
+ },
+ "6e90f166ee": {
+  "ep": 2,
+  "title": "Wings: Wakes in grave, sees reflection",
+  "carried": true
+ },
+ "vd63547d30": {
+  "ep": 2,
+  "title": "wings: Wakes in grave, sees reflection",
+  "carried": true
  }
 }
