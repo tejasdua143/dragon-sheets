@@ -1,0 +1,1166 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Riders of Ruin · 35-Episode QC Findings</title><style>
+:root{color-scheme:light;--bg:#f4f3ef;--panel:#fffefa;--text:#272821;--muted:#56594f;--line:#dad8ce;--mark:#1a675a;--dark:#172923}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.52 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:36px 20px 72px}h1,h2{font-family:Georgia,serif;line-height:1.08;margin:0;letter-spacing:-.022em}h1{font-size:clamp(2.65rem,7vw,5.1rem)}h2{font-size:clamp(1.65rem,3.5vw,2.6rem)}a,button.play{color:var(--mark);text-underline-offset:.17em}a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #37917b;outline-offset:3px}.hero{padding:clamp(24px,5vw,45px);background:var(--dark);color:#f7f4e9;border-radius:11px}.hero p{margin:.68em 0}.hero .subtitle{font-size:1.15rem}.hero a{color:#d5e8dd}.hero .metric{margin-top:1.08rem;color:#e6e9e0}.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:14px 0}.box h2{font:760 1.07rem system-ui}.box p{margin:.55em 0}.box ul{margin:.4em 0;padding-left:1.25em}.box li+li{margin-top:.38em}.nav,.badges,.issuehead,.filters,.proof{display:flex;flex-wrap:wrap;gap:.47rem;align-items:center}.nav{margin-top:.6rem}.nav a{border:1px solid var(--line);padding:.25rem .4rem;border-radius:.24rem;text-decoration:none;font-variant-numeric:tabular-nums}.nav a:hover{background:#e4ede4}.filters{gap:12px;margin-top:.85rem}.filters label{font-size:.9rem;font-weight:650}input,select{font:inherit;background:#fffdfa;border:1px solid #aea99c;border-radius:4px;padding:.35rem}.pill{white-space:nowrap;font-size:.77rem;font-weight:760;border-radius:999px;padding:.18rem .5rem}.high{background:#f7dcd8;color:#8b231d}.medium{background:#f4e9c4;color:#6f4f09}.low{background:#e2ece2;color:#295446}.scroll{overflow:auto}.scroll table{border-collapse:collapse;width:100%;min-width:620px;margin:.6rem 0}.scroll td,.scroll th{border-bottom:1px solid var(--line);text-align:left;padding:.44rem .55rem;vertical-align:top}.scroll th{background:#e9ede3;font-size:.8rem}.scroll td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}.episode{margin-top:27px;padding:26px 0 10px;border-top:2px solid #b7baad;scroll-margin-top:12px}.episodehead{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px}.epnum{margin:0 0 .25rem;text-transform:uppercase;font-weight:780;font-size:.78rem;letter-spacing:.07em;color:var(--muted)}.meta,.links{margin:.36rem 0;color:var(--muted);font-size:.88rem}.finding{border:1px solid var(--line);border-radius:7px;background:var(--panel);padding:.76rem .9rem;margin:.61rem 0}.finding[data-sev=high]{border-left:4px solid #a6554a}.issuehead{gap:.58rem;font-size:.85rem}.status{color:var(--muted);font-size:.82rem}.finding p{margin:.37rem 0}.finding strong{font-weight:760}.expect{color:#465c51}.action{color:#494a40}.proof{align-items:end;margin-top:.44rem;gap:10px}.proof:empty{display:none}.proof figure{margin:.1rem 0;max-width:min(100%,350px)}.proof img{display:block;max-height:180px;max-width:100%;border:1px solid var(--line);border-radius:5px;background:#222}.proof figcaption{font-size:.75rem;color:var(--muted)}details{border-bottom:1px solid var(--line);font-size:.9rem}summary{cursor:pointer;font-weight:690;padding:.6rem 0}.episode ul{padding-left:1.3rem}.episode time{font-variant-numeric:tabular-nums;color:var(--muted)}.play{padding:0;background:none;border:0;font:inherit;cursor:pointer;text-decoration:underline}.player{position:fixed;bottom:.5rem;right:.5rem;padding:.55rem;background:#edf0e7;border:1px solid #aaa;border-radius:7px;display:flex;gap:.4rem;align-items:center}.player audio{max-width:75vw}[hidden]{display:none!important}
+</style></head><body><main>
+<header class="hero"><h1>Riders of Ruin</h1><p class="subtitle">35-episode production QC findings</p>
+<p class="metric">4 h 59 min 24 s · 187 findings and review flags · 98 confirmed or measured · 89 open</p>
+<div class="badges"><span class="pill high">8 high</span> <span class="pill medium">154 medium</span> <span class="pill low">25 low</span></div></header>
+<section class="box"><h2>Priority corrections</h2><ul>
+<li><a href="#ep01">Episode 1 · 05:48</a> — The Riever close-up shows a bulky tan dragon with forelegs against the narrated description of thin, black, forelegless Rievers.</li>
+<li><a href="#ep13">Episode 13 · 01:06 and 01:33</a> — The shot shows Mack when the caption names Jude, and Jude remains on screen when Ollie is meant to wave.</li>
+<li><a href="#ep15">Episode 15 · 04:07, 06:30, 06:51, 08:18 and 09:36</a> — A caption-only black splice interrupts the scene. The brand appears and disappears, and the staged actions change riders.</li>
+<li><a href="#ep17">Episode 17 · 06:37.9</a> — The final beat is about 12 dB quieter than the matched reference in a 100 ms window and the audio track ends 2.31 seconds early.</li>
+<li><a href="#ep35">Episode 35 · 09:08 to 11:14</a> — Poppy changes head shape, horns, and color within the courtyard sequence.</li></ul></section>
+<section class="box" id="coverage"><h2>Coverage and release status</h2>
+<p>All 35 exports were matched to the provided Drive folder by file ID and expected byte count. The timeline indexes 125 written picture directions and 548 spoken script anchors, with 388 asset references from the episodic canvases. Script and spoken text alignment guides the review. Frame links show source evidence near the aligned words, with the sampling time identified.</p>
+<p>The original automated scan crossed the full runtime of all 35 exports and sampled the caption band at four frames per second. The manifest lists 507,728 frames. A higher-sensitivity decode with verified frame count completed for episodes 1, 15, 35, covering 52,259 frames. The remaining episodes have original-source scan evidence, timed speech, and sampled picture checks. Drive returned download-quota pages during the current attempt to reaccess the masters.</p>
+<p><strong>Release sign-off is open.</strong> Continuous audiovisual review remains necessary for short motion artifacts, likeness drift within a shot, lip sync, caption readability and timing in motion, and whether individual effects land on the intended action. This shareable report includes the findings, timecodes, and review status.</p>
+<details><summary>Coverage by episode</summary><div class="scroll"><table><thead><tr><th>Episode</th><th>Runtime</th><th>Frames listed</th><th>Picture coverage</th><th>Confirmed or measured</th><th>Open</th></tr></thead><tbody><tr><td><a href="#ep01">01 · Abandoned in the Ashes</a></td><td>07:33.7</td><td>13,611</td><td>Frame-count-verified pass</td><td>7</td><td>2</td></tr><tr><td><a href="#ep02">02 · Untouched by Dragonfire</a></td><td>05:21.6</td><td>9,649</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>2</td></tr><tr><td><a href="#ep03">03 · Don&#x27;t Look Down</a></td><td>07:31.7</td><td>13,551</td><td>Original full-runtime scan and sampled editorial review</td><td>1</td><td>3</td></tr><tr><td><a href="#ep04">04 · A Vow of Flesh and Fire</a></td><td>08:34.9</td><td>15,447</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>2</td></tr><tr><td><a href="#ep05">05 · Night Ride</a></td><td>07:02.1</td><td>12,662</td><td>Original full-runtime scan and sampled editorial review</td><td>3</td><td>4</td></tr><tr><td><a href="#ep06">06 · Get Out of My Head!</a></td><td>06:55.5</td><td>9,972</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>2</td></tr><tr><td><a href="#ep07">07 · Daddy&#x27;s Little Girl</a></td><td>07:03.5</td><td>10,164</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>1</td></tr><tr><td><a href="#ep08">08 · Choose Your Odds</a></td><td>06:02.7</td><td>8,705</td><td>Original full-runtime scan and sampled editorial review</td><td>3</td><td>1</td></tr><tr><td><a href="#ep09">09 · Cornered in the Barracks</a></td><td>08:29.9</td><td>12,238</td><td>Original full-runtime scan and sampled editorial review</td><td>4</td><td>2</td></tr><tr><td><a href="#ep10">10 · Crocodile Tears</a></td><td>08:34.5</td><td>12,348</td><td>Original full-runtime scan and sampled editorial review</td><td>4</td><td>2</td></tr><tr><td><a href="#ep11">11 · Nothing Comes Free</a></td><td>07:40.5</td><td>13,816</td><td>Original full-runtime scan and sampled editorial review</td><td>4</td><td>4</td></tr><tr><td><a href="#ep12">12 · The Lord Commander&#x27;s Other Daughter</a></td><td>07:15.1</td><td>13,052</td><td>Original full-runtime scan and sampled editorial review</td><td>3</td><td>2</td></tr><tr><td><a href="#ep13">13 · Baptism by Fire</a></td><td>07:46.8</td><td>14,004</td><td>Original full-runtime scan and sampled editorial review</td><td>5</td><td>2</td></tr><tr><td><a href="#ep14">14 · Size Matters</a></td><td>09:02.0</td><td>16,260</td><td>Original full-runtime scan and sampled editorial review</td><td>5</td><td>2</td></tr><tr><td><a href="#ep15">15 · Catching Fire</a></td><td>11:47.4</td><td>21,222</td><td>Frame-count-verified pass</td><td>7</td><td>2</td></tr><tr><td><a href="#ep16">16 · Burning Hot Gossip</a></td><td>09:23.5</td><td>16,906</td><td>Original full-runtime scan and sampled editorial review</td><td>0</td><td>4</td></tr><tr><td><a href="#ep17">17 · Flight Risk</a></td><td>06:38.1</td><td>11,942</td><td>Original full-runtime scan and sampled editorial review</td><td>1</td><td>3</td></tr><tr><td><a href="#ep18">18 · Good Girls Don’t Run</a></td><td>08:33.2</td><td>15,396</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>6</td></tr><tr><td><a href="#ep19">19 · Close Your Eyes</a></td><td>08:31.3</td><td>15,340</td><td>Original full-runtime scan and sampled editorial review</td><td>1</td><td>3</td></tr><tr><td><a href="#ep20">20 · Bending the Rules</a></td><td>08:01.4</td><td>14,442</td><td>Original full-runtime scan and sampled editorial review</td><td>1</td><td>4</td></tr><tr><td><a href="#ep21">21 · Sorry Not Sorry</a></td><td>08:52.7</td><td>15,982</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>3</td></tr><tr><td><a href="#ep22">22 · Our Little Secret</a></td><td>09:12.0</td><td>16,560</td><td>Original full-runtime scan and sampled editorial review</td><td>0</td><td>5</td></tr><tr><td><a href="#ep23">23 · Green-Eyed Dragon</a></td><td>09:53.8</td><td>14,251</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>3</td></tr><tr><td><a href="#ep24">24 · Rude Awakening</a></td><td>09:06.5</td><td>13,116</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>4</td></tr><tr><td><a href="#ep25">25 · Tattletail Tells All</a></td><td>07:59.6</td><td>11,510</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>3</td></tr><tr><td><a href="#ep26">26 · Slip of the Tongue</a></td><td>08:51.0</td><td>15,930</td><td>Original full-runtime scan and sampled editorial review</td><td>5</td><td>3</td></tr><tr><td><a href="#ep27">27 · Hot Seat</a></td><td>10:12.6</td><td>18,377</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>2</td></tr><tr><td><a href="#ep28">28 · Touch and Go</a></td><td>11:01.1</td><td>19,832</td><td>Original full-runtime scan and sampled editorial review</td><td>3</td><td>1</td></tr><tr><td><a href="#ep29">29 · Melting Point</a></td><td>08:53.3</td><td>15,998</td><td>Original full-runtime scan and sampled editorial review</td><td>4</td><td>1</td></tr><tr><td><a href="#ep30">30 · Too Hot To Handle</a></td><td>07:52.8</td><td>14,184</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>2</td></tr><tr><td><a href="#ep31">31 · Up In Smoke</a></td><td>09:48.5</td><td>17,655</td><td>Original full-runtime scan and sampled editorial review</td><td>5</td><td>1</td></tr><tr><td><a href="#ep32">32 · Wrong Place, Wrong Time</a></td><td>09:06.8</td><td>16,405</td><td>Original full-runtime scan and sampled editorial review</td><td>3</td><td>2</td></tr><tr><td><a href="#ep33">33 · Three&#x27;s a Crowd</a></td><td>10:26.5</td><td>15,036</td><td>Original full-runtime scan and sampled editorial review</td><td>2</td><td>2</td></tr><tr><td><a href="#ep34">34 · Stiff Competition</a></td><td>08:11.3</td><td>14,739</td><td>Original full-runtime scan and sampled editorial review</td><td>1</td><td>2</td></tr><tr><td><a href="#ep35">35 · Kink in the Plan</a></td><td>12:06.1</td><td>17,426</td><td>Frame-count-verified pass</td><td>4</td><td>2</td></tr></tbody></table></div></details></section>
+<section class="box"><h2>Find an episode or issue</h2><nav class="nav" aria-label="Episodes"><a href="#ep01">01</a><a href="#ep02">02</a><a href="#ep03">03</a><a href="#ep04">04</a><a href="#ep05">05</a><a href="#ep06">06</a><a href="#ep07">07</a><a href="#ep08">08</a><a href="#ep09">09</a><a href="#ep10">10</a><a href="#ep11">11</a><a href="#ep12">12</a><a href="#ep13">13</a><a href="#ep14">14</a><a href="#ep15">15</a><a href="#ep16">16</a><a href="#ep17">17</a><a href="#ep18">18</a><a href="#ep19">19</a><a href="#ep20">20</a><a href="#ep21">21</a><a href="#ep22">22</a><a href="#ep23">23</a><a href="#ep24">24</a><a href="#ep25">25</a><a href="#ep26">26</a><a href="#ep27">27</a><a href="#ep28">28</a><a href="#ep29">29</a><a href="#ep30">30</a><a href="#ep31">31</a><a href="#ep32">32</a><a href="#ep33">33</a><a href="#ep34">34</a><a href="#ep35">35</a></nav><div class="filters">
+<label>Search <input id="query" type="search" placeholder="e.g. dragon, caption, jacket"></label>
+<label>Severity <select name="sev"><option value="">All</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select></label>
+<label>Area <select name="cat"><option value="">All</option><option>Picture</option><option>Subtitles</option><option>Audio/SFX</option></select></label>
+<label>Evidence <select name="status"><option value="">All</option><option>Confirmed</option><option>Measured</option><option>Detected</option><option>Needs playback</option></select></label>
+</div><p id="count" aria-live="polite"></p>
+<p><strong>High</strong> · story, continuity, or ending issue serious enough to hold release. <strong>Medium</strong> · material picture, caption, or audio correction or review. <strong>Low</strong> · local polish or lower-impact technical review.</p>
+<p><strong>Confirmed</strong> · supported by observed evidence. <strong>Measured</strong> · supported by source timings or signal analysis. <strong>Detected</strong> · automated candidate. <strong>Needs playback</strong> · requires synchronized review.</p></section>
+<section class="episode" id="ep01"><div class="episodehead"><div><p class="epnum">Episode 01</p><h2>Abandoned in the Ashes</h2></div><div class="badges"><span class="pill medium">8 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">07:33.7 · Square captioned export · 7 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:14.0–00:15.2</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 27 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:14.0, 00:48.0, 01:24.0, 01:28.2.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>Full mix</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +1.6 dBTP in the decoded export.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>05:48</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The script describes thin, black Rievers with ragged wings and no forelegs. The canvas specifies the same silhouette.</p>
+    <p class="observed"><strong>On screen</strong> The close-up shows a bulky tan dragon with forelegs while the picture’s own caption describes thin, black, forelegless Rievers.</p>
+    <p class="action"><strong>Action</strong> Replace the close-up with the thin black Riever design specified in the Episode 1 canvas and carry that design through the attack.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>06:42</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The narration describes Frank climbing out naked. The approved wardrobe and dialogue should communicate the same level of coverage.</p>
+    <p class="observed"><strong>On screen</strong> Frank wears a wrap when he climbs out while the narration describes him as naked.</p>
+    <p class="action"><strong>Action</strong> Match the spoken and captioned description to the approved level of coverage, or restage the shot.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>03:56.75–04:00.75</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The caption begins around 03:52.3 over the dragon picture. The localized speech transcript places the line about filling the cups around 03:54–03:59. The caption is absent in the 03:58.55 still while Della pours.</p>
+    <p class="action"><strong>Action</strong> Retime the line to the spoken phrase and preserve it through the pour.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>05:35.00–05:38.00</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The end of Della’s line about Lady Ember throwing her out is absent at the captured mid-line frame.</p>
+    <p class="action"><strong>Action</strong> Restore the missing caption and verify cue boundaries with the approved audio.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>06:47.25–06:49.75</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The caption area is blank while the narration finishes the line about Frank’s dragon and moves into Lady Ember’s next action.</p>
+    <p class="action"><strong>Action</strong> Restore the missing caption and verify cue boundaries with the approved audio.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>06:15.0–06:16.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “would we go to war again?”. The matching speech is estimated at 06:18.8–06:21.6.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>06:44.0–06:46.0</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Mixed audio differs from the Drive reference in this window. Lowest waveform correlation 0.69.</p>
+    <p class="action"><strong>Action</strong> Listen against the reference for altered effects, music, balance or processing.</p>
+    
+    </article></div></section><section class="episode" id="ep02"><div class="episodehead"><div><p class="epnum">Episode 02</p><h2>Untouched by Dragonfire</h2></div><div class="badges"><span class="pill medium">3 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">05:21.6 · Square captioned export · 2 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>02:36 (verified frame)</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Keep Della’s original scar pattern on one cheek and treat the scalp injury as a separate wound.</p>
+    <p class="observed"><strong>On screen</strong> Della has long claw scars on both cheeks while she lies injured.</p>
+    <p class="action"><strong>Action</strong> Keep the original scars on one cheek and distinguish the new scalp injury.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:10.2–00:13.2</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 13 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:10.2, 00:52.5, 01:33.2, 01:36.2.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:08.0–04:09.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “for a thousand years.”. The matching speech is estimated at 04:11.4–04:13.4.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>00:32.0–00:34.0</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Mixed audio differs from the Drive reference in this window. Lowest waveform correlation 0.69.</p>
+    <p class="action"><strong>Action</strong> Listen against the reference for altered effects, music, balance or processing.</p>
+    
+    </article></div></section><section class="episode" id="ep03"><div class="episodehead"><div><p class="epnum">Episode 03</p><h2>Don&#x27;t Look Down</h2></div><div class="badges"><span class="pill medium">3 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">07:31.7 · Square captioned export · 1 confirmed or measured · 3 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>06:15–06:21</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Mack discovers three matching palm burns. Keep the three-mark pattern stable across the insert and reaction.</p>
+    <p class="observed"><strong>On screen</strong> The three slender, glowing lines in Mack’s palm become an irregular red wound across the cut. The reverse also adds a second set of claw marks to Della’s cheek.</p>
+    <p class="action"><strong>Action</strong> Match the three palm burns across the insert and reaction. Use Della’s approved one-cheek scar pattern.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:10.0–00:12.5</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 24 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:10.0, 01:09.5, 01:42.2, 02:00.8.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:27.5–07:29.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “looked like my luck had finally run”. The matching speech is estimated at 07:29.1–07:32.2.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>03:15.2–03:16.2</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> 0.93 seconds below −45 dB in the body of the episode.</p>
+    <p class="action"><strong>Action</strong> Check whether the pause is intentional and whether ambience or effects drop out.</p>
+    
+    </article></div></section><section class="episode" id="ep04"><div class="episodehead"><div><p class="epnum">Episode 04</p><h2>A Vow of Flesh and Fire</h2></div><div class="badges"><span class="pill high">1 high</span> <span class="pill medium">2 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">08:34.9 · Square captioned export · 2 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="high" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill high">High</span><strong>01:07.5–01:09.8</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The script gives Della’s name and rank together when the Wall lists her at number twenty.</p>
+    <p class="observed"><strong>On screen</strong> Della’s name and rank are illegible on the Wall during the “Twenty: Della Marsh” reveal.</p>
+    <p class="action"><strong>Action</strong> Show a legible insert on the stone at the reveal.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:04.8–00:08.8</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 29 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:04.8, 00:14.2, 00:17.8, 01:07.5.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:00.5–04:02.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “but she stood perfectly still.”. The matching speech is estimated at 04:03.9–04:07.2.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>Full mix</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +0.1 dBTP in the decoded export.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article></div></section><section class="episode" id="ep05"><div class="episodehead"><div><p class="epnum">Episode 05</p><h2>Night Ride</h2></div><div class="badges"><span class="pill high">1 high</span> <span class="pill medium">4 medium</span> <span class="pill low">2 low</span></div></div><p class="meta">07:02.1 · Square captioned export · 3 confirmed or measured · 4 open</p><div class="findings"><article class="finding" data-sev="high" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill high">High</span><strong>06:36–06:40, reveal near 06:55–07:01</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Della turns and recognizes Leon by his white-blond hair and green eyes. Until that beat, the script calls him a cloaked rider.</p>
+    <p class="observed"><strong>On screen</strong> Leon’s full face is exposed behind Della before the scripted beat in which she turns and recognizes his white-blond hair and green eyes.</p>
+    <p class="action"><strong>Action</strong> Hold his face in shadow or behind the cloak until the recognition beat.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>02:21.3 (sample)</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The narration establishes a sharp, light-brown bob and cold grey eyes for Gwen.</p>
+    <p class="observed"><strong>On screen</strong> Gwen has long dark hair instead of her established light-brown bob.</p>
+    <p class="action"><strong>Action</strong> Use Gwen’s scripted design.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:09.2–00:11.5</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 19 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:09.2, 00:26.2, 00:42.8, 00:57.8.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:00</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The opening script direction calls for a close-up of Della blushing bright red.</p>
+    <p class="observed"><strong>On screen</strong> The opening close-up plays glowing claw marks where the script calls for Della to blush bright red.</p>
+    <p class="action"><strong>Action</strong> Give the performance a readable blush and check whether the scar glow belongs in the preceding beat.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:49.5–00:50.5</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “with his fists.”. The matching speech is estimated at 00:51.6–00:52.5.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>04:12.0–04:14.0</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Mixed audio differs from the Drive reference in this window. Lowest waveform correlation 0.69.</p>
+    <p class="action"><strong>Action</strong> Listen against the reference for altered effects, music, balance or processing.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>05:10.0–05:12.0</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Mixed audio differs from the Drive reference in this window. Lowest waveform correlation 0.73.</p>
+    <p class="action"><strong>Action</strong> Listen against the reference for altered effects, music, balance or processing.</p>
+    
+    </article></div></section><section class="episode" id="ep06"><div class="episodehead"><div><p class="epnum">Episode 06</p><h2>Get Out of My Head!</h2></div><div class="badges"><span class="pill medium">4 medium</span></div></div><p class="meta">06:55.5 · Square captioned export · 2 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:46.5–00:49.2</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 17 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:46.5, 01:01.2, 01:04.2, 01:26.5.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Measured" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>06:00.2–06:00.8</strong><span>Picture</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>On screen</strong> The picture is almost black for 0.62 seconds, with a faint isolated glow in the middle. The still confirms the dip. Its editorial intent needs playback.</p>
+    <p class="action"><strong>Action</strong> Check the outgoing and incoming shot. Remove the near-black interval if it is a stray transition.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>03:00–03:36</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    <p class="expect"><strong>Expected</strong> The pool exchange calls attention to Leon’s coverage. Use framing and wording that agree with the approved staging.</p>
+    <p class="observed"><strong>On screen</strong> Leon’s shorts are visible during the pool exchange, including the line about his coverage.</p>
+    <p class="action"><strong>Action</strong> Align the line with the intended framing.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:38.5–04:39.8</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “never seen me before.”. The matching speech is estimated at 04:39.8–04:41.0.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article></div></section><section class="episode" id="ep07"><div class="episodehead"><div><p class="epnum">Episode 07</p><h2>Daddy&#x27;s Little Girl</h2></div><div class="badges"><span class="pill medium">3 medium</span></div></div><p class="meta">07:03.5 · Square captioned export · 2 confirmed or measured · 1 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:06–04:27</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Lacey is described with honey-brown skin, dark curls, and Frank’s gold rings.</p>
+    <p class="observed"><strong>On screen</strong> Lacey’s fair skin and red hair differ from the scripted honey-brown skin and dark curls.</p>
+    <p class="action"><strong>Action</strong> Use Lacey’s established design and retain the gold rings.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:40.5–01:43.2</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 17 sampled spans include stray asterisks, backslashes or both. First occurrences at 01:40.5, 02:05.5, 02:20.2, 03:01.2.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>02:18.2–02:20.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “below, to shovel dragon dung.”. The matching speech is estimated at 02:19.9–02:21.9.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article></div></section><section class="episode" id="ep08"><div class="episodehead"><div><p class="epnum">Episode 08</p><h2>Choose Your Odds</h2></div><div class="badges"><span class="pill medium">4 medium</span></div></div><p class="meta">06:02.7 · Square captioned export · 3 confirmed or measured · 1 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:15.2–00:15.8</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 13 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:15.2, 00:35.0, 00:40.2, 00:43.5.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>05:24</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Leon brushes Della’s ear with his lips as he whispers.</p>
+    <p class="observed"><strong>On screen</strong> During “His lips brushed my ear,” Leon’s face reads as pressed against Della’s cheek near her lips. The ear contact is obscured in the profile shot.</p>
+    <p class="action"><strong>Action</strong> Reframe or cut to an angle that makes the scripted ear contact readable.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>06:00–06:01</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> On the line about Ruin opening his eye, the eye-opening should be readable in the picture.</p>
+    <p class="observed"><strong>On screen</strong> Ruin’s eyelid is shut during the caption “Ruin opened his eye” and remains shut in the following close-up at 06:01.</p>
+    <p class="action"><strong>Action</strong> Show the eyelid opening on that line and hold the reveal long enough to register.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>05:36</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>On screen</strong> The sampled reverse holds on Della in her Academy leathers around the above-the-clouds callback. The samples leave open whether the sequence uses a literal flight insert.</p>
+    <p class="action"><strong>Action</strong> If the cut returns to the flight, reuse the cream-sweater continuity from Episode 5. If it stays on the Bonewalk, retain the current leathers.</p>
+    
+    </article></div></section><section class="episode" id="ep09"><div class="episodehead"><div><p class="epnum">Episode 09</p><h2>Cornered in the Barracks</h2></div><div class="badges"><span class="pill medium">6 medium</span></div></div><p class="meta">08:29.9 · Square captioned export · 4 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:28.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The last burned-in caption displays “Dramatic sting” surrounded by asterisks.</p>
+    <p class="action"><strong>Action</strong> Remove the music direction from the caption source and check the intended cue in the mix.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>02:14.8–02:18.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 17 sampled spans include stray asterisks, backslashes or both. First occurrences at 02:14.8, 02:32.5, 02:34.8, 02:36.5.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:12</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>On screen</strong> Della’s claw marks appear on both cheeks.</p>
+    <p class="action"><strong>Action</strong> Use her established one-cheek scar pattern.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>≈02:21–02:23</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Celia is established with chestnut hair in a braided crown.</p>
+    <p class="observed"><strong>On screen</strong> The cutaway shows Celia blonde, with a long side braid. Her Episode 8 look has a chestnut braided crown.</p>
+    <p class="action"><strong>Action</strong> Use the established Celia model in the cutaway.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:16.8–00:19.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “Somewhere far off, a dragon roared.”. The matching speech is estimated at 00:18.0–00:20.6.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:27.9–08:29.9</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “Dramatic sting”. The export goes below −45 dB for the final 2.00 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep10"><div class="episodehead"><div><p class="epnum">Episode 10</p><h2>Crocodile Tears</h2></div><div class="badges"><span class="pill medium">6 medium</span></div></div><p class="meta">08:34.5 · Square captioned export · 4 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>05:24–05:29</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The caption reads “how strange it was strange that I,” and the duplicate is also in the narration.</p>
+    <p class="action"><strong>Action</strong> Remove the second “strange” in both.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:36</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>On screen</strong> Della’s claw marks appear on both cheeks.</p>
+    <p class="action"><strong>Action</strong> Use her established one-cheek scar pattern.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:01.0–00:02.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 11 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:01.0, 00:20.2, 01:04.2, 02:24.0.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>≈08:18–08:20</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The narration explicitly turns from Leon to Jude in this beat.</p>
+    <p class="observed"><strong>On screen</strong> A white-haired Leon remains on screen under the burned-in words “Now, it was Jude.”</p>
+    <p class="action"><strong>Action</strong> Cut to Jude as he is named.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:30.2–08:32.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “I was wondering the same thing.”. The matching speech is estimated at 08:33.2–08:38.0.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:32.4–08:34.5</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “HEAVY FADE OUT”. The export goes below −45 dB for the final 2.10 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep11"><div class="episodehead"><div><p class="epnum">Episode 11</p><h2>Nothing Comes Free</h2></div><div class="badges"><span class="pill medium">5 medium</span> <span class="pill low">3 low</span></div></div><p class="meta">07:40.5 · Square captioned export · 4 confirmed or measured · 4 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>05:27</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The caption reads “You were here there whole time?”</p>
+    <p class="action"><strong>Action</strong> Change to “You were here the whole time?” and check the spoken line.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:33</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The caption “What?” is followed by the production direction “Dramatic, mysterious” and literal asterisks.</p>
+    <p class="action"><strong>Action</strong> Remove the direction and asterisks from the captions.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:41.5–00:45.2</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 11 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:41.5, 01:29.0, 02:57.8, 03:00.0.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>03:46.2–03:47.0</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “any of them.”. The matching speech is estimated at 03:48.8–03:49.8.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:38.6–07:40.5</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “Sharp, curious sting”. The export goes below −45 dB for the final 1.98 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>Full mix</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +0.4 dBTP in the decoded export.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill low">Low</span><strong>04:24–04:30</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>On screen</strong> The close-ups show both a large opening and a separate charred patch. The sequence needs a playback check for whether the freshly formed hole reads distinctly.</p>
+    <p class="action"><strong>Action</strong> Keep the moment where the leather breaks visible and retain a shot of the ash.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>02:04.4–02:05.3</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> 0.92 seconds below −45 dB in the body of the episode.</p>
+    <p class="action"><strong>Action</strong> Check whether the pause is intentional and whether ambience or effects drop out.</p>
+    
+    </article></div></section><section class="episode" id="ep12"><div class="episodehead"><div><p class="epnum">Episode 12</p><h2>The Lord Commander&#x27;s Other Daughter</h2></div><div class="badges"><span class="pill medium">5 medium</span></div></div><p class="meta">07:15.1 · Square captioned export · 3 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:47–04:50</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The export carries the script typo “She crossed the door room and paused as the door” in speech and captions.</p>
+    <p class="action"><strong>Action</strong> Use “She crossed the room and paused at the door” in both.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:07.3 (sample)</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The new burgundy riding jacket should match in the mirror and foreground.</p>
+    <p class="observed"><strong>On screen</strong> In the closing mirror shot, the jacket reads dark charcoal in the reflection while the foreground jacket reads burgundy.</p>
+    <p class="action"><strong>Action</strong> Match the jacket color in the reflection.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:39.5–00:43.2</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 14 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:39.5, 00:54.5, 01:05.5, 01:30.2.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>03:48.2–03:49.8</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “attending, little conscript.””. The matching speech is estimated at 03:51.3–03:53.4.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:13.1–07:15.1</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “DRAMATIC SWELL”. The export goes below −45 dB for the final 1.91 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep13"><div class="episodehead"><div><p class="epnum">Episode 13</p><h2>Baptism by Fire</h2></div><div class="badges"><span class="pill high">1 high</span> <span class="pill medium">5 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">07:46.8 · Square captioned export · 5 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="high" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill high">High</span><strong>≈01:06–01:08 and 01:33</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The script introduces Mack and Jude individually, then specifically gives the wave to Ollie.</p>
+    <p class="observed"><strong>On screen</strong> Mack appears under the caption “Jude.” Later, Jude remains in close-up as the caption says Ollie waved.</p>
+    <p class="action"><strong>Action</strong> Show the named rider on each introduction and include Ollie’s wave.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:26.0–00:28.2</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 9 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:26.0, 01:38.2, 02:39.0, 04:42.0.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>≈04:48–04:50</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> All four riders descend together. The shot should establish all four so the next beat reads.</p>
+    <p class="observed"><strong>On screen</strong> The wide shot on “the Four descended” only makes three riders readable.</p>
+    <p class="action"><strong>Action</strong> Choose a wide in which all four descending riders are identifiable.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:00–07:46.8</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The original mix measures −14.4 LUFS integrated. The batch median is −16.0 LUFS, a difference of 1.6 LU.</p>
+    <p class="action"><strong>Action</strong> Check adjacent episodes in sequence and align the gain with the approved delivery target.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:18.2–00:20.8</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “And every cadet seemed to be talking.”. The matching speech is estimated at 00:20.4–00:24.5.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:44.7–07:46.8</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “SHARP STING”. The export goes below −45 dB for the final 2.10 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>≈ 04:51.3</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +0.7 dBTP in the decoded export. The time points to the peak area in the review audio.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article></div></section><section class="episode" id="ep14"><div class="episodehead"><div><p class="epnum">Episode 14</p><h2>Size Matters</h2></div><div class="badges"><span class="pill medium">6 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">09:02.0 · Square captioned export · 5 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>05:39</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The established Leon model has white-blond hair.</p>
+    <p class="observed"><strong>Finding</strong> The spoken description “Leon’s dark hair” contradicts his established white-blond appearance.</p>
+    <p class="action"><strong>Action</strong> Correct the narration and its caption to match the character.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:06–08:16</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script errors “his grin cock” and “the word had narrowed” carry into the export.</p>
+    <p class="action"><strong>Action</strong> Use “his grin cocky” and “the world had narrowed” in speech and captions.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:07.8–00:10.2</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 12 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:07.8, 00:36.2, 01:37.8, 01:54.2.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:15–01:54</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Narration describes the riders as naked. The written line and approved visual coverage need to agree.</p>
+    <p class="observed"><strong>On screen</strong> The Four are visibly wearing shorts while the narration describes them as naked.</p>
+    <p class="action"><strong>Action</strong> Align the narration and captions with the approved wardrobe and staging.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>03:37.2–03:38.0</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “I wasn’t afraid.”. The matching speech is estimated at 03:40.2–03:42.2.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>09:00.1–09:02.0</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “CONFRONTATION IN BATTLE, DANGER SWELLING”. The export goes below −45 dB for the final 1.87 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>Full mix</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +0.2 dBTP in the decoded export.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article></div></section><section class="episode" id="ep15"><div class="episodehead"><div><p class="epnum">Episode 15</p><h2>Catching Fire</h2></div><div class="badges"><span class="pill high">3 high</span> <span class="pill medium">6 medium</span></div></div><p class="meta">11:47.4 · Square captioned export · 7 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="high" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill high">High</span><strong>09:36–09:42</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Jude and Mack catch Della when she collapses.</p>
+    <p class="observed"><strong>On screen</strong> Jude and white-haired Leon hold Della on either side as she collapses. The script assigns the catch to Jude and Mack.</p>
+    <p class="action"><strong>Action</strong> Show Mack and Jude catching her.</p>
+    
+    </article><article class="finding" data-sev="high" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill high">High</span><strong>06:30 and 10:18</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The branding fails and leaves Della’s skin unmarked.</p>
+    <p class="observed"><strong>On screen</strong> A dragon-shaped mark is already visible on Della’s skin beneath Jude’s iron at 06:30. At 10:18 the picture and caption establish that the previously branded area is unmarked.</p>
+    <p class="action"><strong>Action</strong> Remove the early skin mark so the sequence preserves the scripted failed branding.</p>
+    
+    </article><article class="finding" data-sev="high" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill high">High</span><strong>06:51 and 08:18</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Ollie loosens the collar and presses the final branding iron.</p>
+    <p class="observed"><strong>On screen</strong> The dark-haired Mack model opens Della’s collar and later extends the final brand. Blond Ollie is visible behind him while the caption names Ollie as the one pressing the iron.</p>
+    <p class="action"><strong>Action</strong> Show Ollie performing both actions, and retain Mack’s position in the group.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>06:54.3–06:56.3</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The scripted line contains “I didn’t want to cool done,” and that wording carries into the export.</p>
+    <p class="action"><strong>Action</strong> Use “I didn’t want to cool down” in speech and captions.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:48.2–00:50.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 14 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:48.2, 01:02.2, 01:26.2, 01:29.2.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:07.433–04:07.967</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>On screen</strong> The caption remains on a black picture for 0.53 seconds between the skin close-up and the arena wide. The surrounding frames and high-sensitivity decode confirm the splice.</p>
+    <p class="action"><strong>Action</strong> Remove the black segment or use the intended transition while preserving caption timing.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>05:12–05:18</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The same iron with the Academy dragon emblem is passed among the riders.</p>
+    <p class="observed"><strong>On screen</strong> Mack’s attempt uses a thick square branding block with a plain face. The ritual later cuts back to a flat plate carrying the Academy’s dragon emblem, though the script passes the same branding iron between the riders.</p>
+    <p class="action"><strong>Action</strong> Use one emblem plate and preserve its scale, thickness, and handle through the handoffs.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>02:00.8–02:01.5</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “with the Four.”. The matching speech is estimated at 02:03.8–02:05.2.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>11:45.3–11:47.4</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “MORTIFIED STING”. The export goes below −45 dB for the final 2.07 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep16"><div class="episodehead"><div><p class="epnum">Episode 16</p><h2>Burning Hot Gossip</h2></div><div class="badges"><span class="pill medium">3 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">09:23.5 · Square captioned export · 0 confirmed or measured · 4 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:48.0–00:50.5</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 10 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:48.0, 01:46.0, 03:52.8, 04:09.2.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:04.2–07:06.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “It’s how the students of the Academy”. The matching speech is estimated at 07:10.0–07:10.3.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>09:21.5–09:23.5</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “DRAMATIC SWELL”. The export goes below −45 dB for the final 2.07 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill low">Low</span><strong>04:26.7–04:29.3</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>On screen</strong> Picture stays nearly static for 2.7 seconds.</p>
+    <p class="action"><strong>Action</strong> Check motion across the hold.</p>
+    
+    </article></div></section><section class="episode" id="ep17"><div class="episodehead"><div><p class="epnum">Episode 17</p><h2>Flight Risk</h2></div><div class="badges"><span class="pill high">1 high</span> <span class="pill medium">3 medium</span></div></div><p class="meta">06:38.1 · Square captioned export · 1 confirmed or measured · 3 open</p><div class="findings"><article class="finding" data-sev="high" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill high">High</span><strong>06:37.6–06:38.1</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The export loses level at the end of the final spoken line and stops 2.31 seconds ahead of the reference. At 06:37.9 it is 12 dB below the reference. Targeted transcription still recovers “For me.”</p>
+    <p class="action"><strong>Action</strong> Restore the reference ending and recheck the last line, its caption and the audio tail.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:22.2–01:24.8</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 18 sampled spans include stray asterisks, backslashes or both. First occurrences at 01:22.2, 02:02.8, 02:20.2, 02:53.8.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>06:36.3–06:38.1</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script calls for a “terrifying sting” at the ending. The export cuts off before the reference tail and leaves no clear space for the hit to decay.</p>
+    <p class="action"><strong>Action</strong> Check that the sting is present and audible, then preserve its full decay with the final spoken sound.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:49.5–04:51.5</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “** [rushed through the woods.”. The matching speech is estimated at 04:51.6–04:55.9.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article></div></section><section class="episode" id="ep18"><div class="episodehead"><div><p class="epnum">Episode 18</p><h2>Good Girls Don’t Run</h2></div><div class="badges"><span class="pill medium">4 medium</span> <span class="pill low">4 low</span></div></div><p class="meta">08:33.2 · Square captioned export · 2 confirmed or measured · 6 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:10.8–00:12.2</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 10 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:10.8, 01:15.8, 02:12.2, 02:24.5.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:22.5 and 02:07.5</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Maintain Della’s one-cheek scar pattern across reverse angles.</p>
+    <p class="observed"><strong>On screen</strong> Della’s claw scars switch between cheeks in successive classroom angles, and the marks also change in count and length.</p>
+    <p class="action"><strong>Action</strong> Use the approved one-cheek pattern across the shot and reverse shot.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:43.2–01:44.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “and got to his feet.”. The matching speech is estimated at 01:46.2–01:48.2.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:31.2–08:33.2</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “DANGEROUS STING”. The export goes below −45 dB for the final 2.00 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>≈ 04:33.4</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +0.5 dBTP in the decoded export. The time points to the peak area in the review audio.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill low">Low</span><strong>01:03.7–01:05.7</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>On screen</strong> Picture stays nearly static for 2.0 seconds.</p>
+    <p class="action"><strong>Action</strong> Check motion across the hold.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill low">Low</span><strong>01:06.0–01:08.0</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>On screen</strong> Picture stays nearly static for 2.0 seconds.</p>
+    <p class="action"><strong>Action</strong> Check motion across the hold.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>00:08.0–00:10.0</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Mixed audio differs from the Drive reference in this window. Lowest waveform correlation 0.71.</p>
+    <p class="action"><strong>Action</strong> Listen against the reference for altered effects, music, balance or processing.</p>
+    
+    </article></div></section><section class="episode" id="ep19"><div class="episodehead"><div><p class="epnum">Episode 19</p><h2>Close Your Eyes</h2></div><div class="badges"><span class="pill medium">4 medium</span></div></div><p class="meta">08:31.3 · Square captioned export · 1 confirmed or measured · 3 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:57.2–01:00.0</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 11 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:57.2, 01:39.0, 03:10.0, 03:28.0.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:07.5</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The previous classroom scene establishes a single scarred cheek.</p>
+    <p class="observed"><strong>On screen</strong> The opening close-up adds a separate red scratch to Della’s opposite cheek while her established claw scars are visible on the other side.</p>
+    <p class="action"><strong>Action</strong> Match the classroom continuity from the preceding scene and remove the extra injury unless intended.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>03:30.8–03:33.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “arms, before letting my eyes fall closed.”. The matching speech is estimated at 03:33.3–03:37.9.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:29.3–08:31.3</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “INTIMATE, DANGEROUS SWELL”. The export goes below −45 dB for the final 2.00 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep20"><div class="episodehead"><div><p class="epnum">Episode 20</p><h2>Bending the Rules</h2></div><div class="badges"><span class="pill medium">4 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">08:01.4 · Square captioned export · 1 confirmed or measured · 4 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:40.0–00:43.2</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 7 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:40.0, 03:38.8, 04:30.5, 04:46.0.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:16.25–01:17.75</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Leon and Della’s exchange reaches “me, can you?” with no caption at the captured mid-line frame.</p>
+    <p class="action"><strong>Action</strong> Restore the missing caption and verify cue boundaries with the approved audio.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:18.0–00:19.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “But only just.”. The matching speech is estimated at 00:21.6–00:24.1.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:58.5–08:01.4</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “DRAMATIC SWELL”. The export goes below −45 dB for the final 2.91 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>07:58.5–08:01.4</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The export adds roughly 0.78 seconds after the reference mix has ended.</p>
+    <p class="action"><strong>Action</strong> Confirm the intended tail length.</p>
+    
+    </article></div></section><section class="episode" id="ep21"><div class="episodehead"><div><p class="epnum">Episode 21</p><h2>Sorry Not Sorry</h2></div><div class="badges"><span class="pill medium">5 medium</span></div></div><p class="meta">08:52.7 · Square captioned export · 2 confirmed or measured · 3 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:39.8–00:42.2</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 14 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:39.8, 01:22.8, 01:49.0, 01:59.2.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>Full mix</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +1.7 dBTP in the decoded export.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>03:05.50–03:09.00</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The spoken phrase “that little town” falls in a blank caption window.</p>
+    <p class="action"><strong>Action</strong> Restore the missing caption and verify cue boundaries with the approved audio.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:46.5–04:47.8</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “tell Leon as much.”. The matching speech is estimated at 04:49.6–04:51.5.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:50.6–08:52.7</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “SENSE OF SWELLING DESIRE AND CONFRONTATION IN BATTLE”. The export goes below −45 dB for the final 2.15 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep22"><div class="episodehead"><div><p class="epnum">Episode 22</p><h2>Our Little Secret</h2></div><div class="badges"><span class="pill medium">4 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">09:12.0 · Square captioned export · 0 confirmed or measured · 5 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:02.2–01:06.0</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 7 sampled spans include stray asterisks, backslashes or both. First occurrences at 01:02.2, 02:06.8, 02:29.0, 04:28.8.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>09:08.5–09:09.8</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “line, and sinker.”. The matching speech is estimated at 09:10.2–09:11.5.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>09:09.8–09:12.0</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “FRUSTRATION SWELLING”. The export goes below −45 dB for the final 2.17 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>≈06:07.5</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    <p class="expect"><strong>Expected</strong> The canvas calls for a readable first kiss between Della and Leon at the classroom desk.</p>
+    <p class="observed"><strong>On screen</strong> The frame on the burned-in words “Our first kiss” holds a distant classroom wide. The couple’s contact is difficult to read at that moment.</p>
+    <p class="action"><strong>Action</strong> Check the surrounding cut in motion. Hold a readable two-shot on the first-kiss beat if the close-up lands elsewhere.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill low">Low</span><strong>07:33.7–07:36.0</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>On screen</strong> Picture stays nearly static for 2.3 seconds.</p>
+    <p class="action"><strong>Action</strong> Check motion across the hold.</p>
+    
+    </article></div></section><section class="episode" id="ep23"><div class="episodehead"><div><p class="epnum">Episode 23</p><h2>Green-Eyed Dragon</h2></div><div class="badges"><span class="pill medium">5 medium</span></div></div><p class="meta">09:53.8 · Square captioned export · 2 confirmed or measured · 3 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>09:51.5–09:53.8</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The closing caption displays “Angry sting” as production text.</p>
+    <p class="action"><strong>Action</strong> Remove the cue text. Retain and check the intended audio sting.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:10.5–00:14.2</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 9 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:10.5, 02:40.5, 02:56.0, 03:03.0.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>≈ 04:18.8</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +1.1 dBTP in the decoded export. The time points to the peak area in the review audio.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:53.25–01:58.25</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The narration about the memory vanishing and Tallow following Leon continues through a blank caption window.</p>
+    <p class="action"><strong>Action</strong> Restore the missing caption and verify cue boundaries with the approved audio.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>09:51.6–09:53.8</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “Angry sting”. The export goes below −45 dB for the final 2.17 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep24"><div class="episodehead"><div><p class="epnum">Episode 24</p><h2>Rude Awakening</h2></div><div class="badges"><span class="pill medium">5 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">09:06.5 · Square captioned export · 2 confirmed or measured · 4 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>09:04.0–09:06.5</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The closing caption displays “Mortified, comic sting.”</p>
+    <p class="action"><strong>Action</strong> Remove the production text from the captions and check the sting in the mix.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:43.2–00:47.8</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 9 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:43.2, 01:47.2, 03:11.2, 04:21.8.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:16.75–01:18.00</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The caption disappears during the narration about Della still feeling hot.</p>
+    <p class="action"><strong>Action</strong> Restore the missing caption and verify cue boundaries with the approved audio.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>03:33.0–03:34.5</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “Sol did what he said.”. The matching speech is estimated at 03:35.1–03:36.5.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>09:04.2–09:06.5</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “Mortified, comic sting”. The export goes below −45 dB for the final 2.28 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill low">Low</span><strong>04:06.0–04:08.0</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>On screen</strong> Picture stays nearly static for 2.0 seconds.</p>
+    <p class="action"><strong>Action</strong> Check motion across the hold.</p>
+    
+    </article></div></section><section class="episode" id="ep25"><div class="episodehead"><div><p class="epnum">Episode 25</p><h2>Tattletail Tells All</h2></div><div class="badges"><span class="pill medium">5 medium</span></div></div><p class="meta">07:59.6 · Square captioned export · 2 confirmed or measured · 3 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:48.3 and 07:56.8</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> “Mysterious strings” and “Dramatic sting” appear inside the burned-in captions.</p>
+    <p class="action"><strong>Action</strong> Remove the two score directions while retaining the intended music.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Detected" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:15.0–00:18.0</strong><span>Subtitles</span><span class="status">Detected</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 9 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:15.0, 03:24.2, 05:06.5, 05:17.8.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:06.8–04:07.5</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The script makes Lady Ember’s printed name the reveal. The canvas specifies an identifiable Tattletail gossip column on the Flyer.</p>
+    <p class="observed"><strong>On screen</strong> The Tattletail Flyer insert shows garbled lettering as Della stops on Lady Ember’s name. The canvas calls for the gossip column and the script makes the name in print the reveal.</p>
+    <p class="action"><strong>Action</strong> Typeset the approved column and frame the relevant name and line clearly.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>05:36.8–05:38.0</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “And laughed again.”. The matching speech is estimated at 05:38.6–05:41.8.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:57.5–07:59.6</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “Dramatic sting”. The export goes below −45 dB for the final 2.01 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep26"><div class="episodehead"><div><p class="epnum">Episode 26</p><h2>Slip of the Tongue</h2></div><div class="badges"><span class="pill medium">7 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">08:51.0 · Square captioned export · 5 confirmed or measured · 3 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>03:10.8</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The direction “quiet warning” appears in the burned-in caption before “Her voice turned.”</p>
+    <p class="action"><strong>Action</strong> Remove the direction and its literal asterisks.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:48.8</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The end caption displays “Mysterious sting.”</p>
+    <p class="action"><strong>Action</strong> Remove the cue text and check the intended audio sting.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:20.5 and 00:53.8</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The pictures show literal backslashes and asterisks before “Nadia caught up beside” and “I spun around again.”</p>
+    <p class="action"><strong>Action</strong> Remove the source formatting tokens throughout this episode.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:09.5–00:10.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 13 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:09.5, 00:20.5, 00:53.8, 02:39.5.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:47.8–01:49.0</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “Come on, or we&#x27;ll be late.””. The matching speech is estimated at 01:49.7–01:53.2.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:48.9–08:51.0</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “Mysterious sting”. The export goes below −45 dB for the final 2.12 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>≈07:37.5; compare Episode 27 at ≈05:22.5</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    <p class="expect"><strong>Expected</strong> The canvas identifies the classroom instructor as Strand in both episodes. Episode 27 continues the same Dragon Lore lesson.</p>
+    <p class="observed"><strong>On screen</strong> The Episode 26 establishing shot makes the instructor’s face and hair hard to reconcile with the more clearly identifiable Strand close-up in Episode 27.</p>
+    <p class="action"><strong>Action</strong> Check the approved Strand reference and both original shots at full resolution. Replace or match the first instructor plate if the casting has changed.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>Full mix</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +0.1 dBTP in the decoded export.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article></div></section><section class="episode" id="ep27"><div class="episodehead"><div><p class="epnum">Episode 27</p><h2>Hot Seat</h2></div><div class="badges"><span class="pill medium">4 medium</span></div></div><p class="meta">10:12.6 · Square captioned export · 2 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:26.0–01:27.2</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 5 sampled spans include stray asterisks, backslashes or both. First occurrences at 01:26.0, 03:11.8, 06:53.0, 07:48.0.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Measured" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:18.967–07:19.933</strong><span>Picture</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>On screen</strong> A nearly one-second black picture follows the shot of Mack saying “You lost them on your own.” The source log and 07:19.4 still agree.</p>
+    <p class="action"><strong>Action</strong> Verify that the black interval is an intentional passage into the next shot. Replace it if the cut should be continuous.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>06:37.2–06:38.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “on my first day.”. The matching speech is estimated at 06:39.2–06:40.6.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>10:10.7–10:12.6</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “Sharp, mortified sting”. The export goes below −45 dB for the final 1.91 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep28"><div class="episodehead"><div><p class="epnum">Episode 28</p><h2>Touch and Go</h2></div><div class="badges"><span class="pill medium">4 medium</span></div></div><p class="meta">11:01.1 · Square captioned export · 3 confirmed or measured · 1 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>10:57.5</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The closing caption displays the production text “Charged sting.”</p>
+    <p class="action"><strong>Action</strong> Remove the production direction from the captions and check the audio hit.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:09.5–00:10.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 4 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:09.5, 07:35.5, 08:49.0, 10:57.5.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:06.8–04:07.5</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Keep the established scar pattern on one cheek through the library scene.</p>
+    <p class="observed"><strong>On screen</strong> Della has claw scars on both cheeks in the tight library close-up.</p>
+    <p class="action"><strong>Action</strong> Restore the approved scar pattern on one cheek.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>10:58.9–11:01.1</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “Charged sting”. The export goes below −45 dB for the final 2.16 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep29"><div class="episodehead"><div><p class="epnum">Episode 29</p><h2>Melting Point</h2></div><div class="badges"><span class="pill medium">4 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">08:53.3 · Square captioned export · 4 confirmed or measured · 1 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:50.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The export burns in “Dramatic sting” as the last caption.</p>
+    <p class="action"><strong>Action</strong> Remove the music direction from the caption source.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>02:02.8–02:04.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 6 sampled spans include stray asterisks, backslashes or both. First occurrences at 02:02.8, 06:27.8, 06:50.5, 07:48.5.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>06:22.0–06:22.5</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Keep the established scar pattern on one cheek through the library scene.</p>
+    <p class="observed"><strong>On screen</strong> The close-up on “Don’t give me riddles” shows claw scars on both cheeks.</p>
+    <p class="action"><strong>Action</strong> Restore the approved one-cheek pattern through the library sequence.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:50.3–08:53.3</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “Dramatic sting”. The export goes below −45 dB for the final 2.91 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>08:52.394–08:53.257</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The export has an additional 0.86 seconds of audio-track duration beyond the supplied reference.</p>
+    <p class="action"><strong>Action</strong> Check the intended tail length and close the encode to the approved master.</p>
+    
+    </article></div></section><section class="episode" id="ep30"><div class="episodehead"><div><p class="epnum">Episode 30</p><h2>Too Hot To Handle</h2></div><div class="badges"><span class="pill medium">4 medium</span></div></div><p class="meta">07:52.8 · Square captioned export · 2 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>02:21–02:23</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Keep the established scar pattern on one cheek through the library scene.</p>
+    <p class="observed"><strong>On screen</strong> Della appears with three claw marks on both cheeks in a frontal close-up.</p>
+    <p class="action"><strong>Action</strong> Restore the established one-cheek scar pattern.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:05.5–00:07.5</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 8 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:05.5, 00:46.8, 01:21.0, 02:13.2.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:27.5–04:28.5</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “**\ \ **1l swallowed and tore my”. The matching speech is estimated at 04:29.6–04:30.2.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>07:50.6–07:52.8</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “DRAMATIC, DESPERATE SWELLING”. The export goes below −45 dB for the final 2.14 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep31"><div class="episodehead"><div><p class="epnum">Episode 31</p><h2>Up In Smoke</h2></div><div class="badges"><span class="pill medium">4 medium</span> <span class="pill low">2 low</span></div></div><p class="meta">09:48.5 · Square captioned export · 5 confirmed or measured · 1 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>05:22 and 08:21</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Keep the established scar pattern on one cheek through the library scene.</p>
+    <p class="observed"><strong>On screen</strong> Della’s facial scars are visible on both cheeks within the same episode.</p>
+    <p class="action"><strong>Action</strong> Use the established one-cheek scar pattern consistently.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:41.2–01:44.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 9 sampled spans include stray asterisks, backslashes or both. First occurrences at 01:41.2, 01:45.5, 02:33.2, 04:33.5.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:35.8–04:37.5</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Keep the established scar pattern on one cheek through the library scene.</p>
+    <p class="observed"><strong>On screen</strong> The library close-up shows three claw scars on both cheeks. The same issue recurs in the later close-ups.</p>
+    <p class="action"><strong>Action</strong> Lock the approved scar placement across the sequence.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>09:46.4–09:48.5</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “DRAMATIC SWELL OF HEAT AND DESIRE”. The export goes below −45 dB for the final 2.06 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill low">Low</span><strong>06:52.0–06:53.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The caption reads “Jude I like it…”</p>
+    <p class="action"><strong>Action</strong> Insert a comma after “Jude” to mark the direct address.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>≈ 09:02.2</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +0.3 dBTP in the decoded export. The time points to the peak area in the review audio.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article></div></section><section class="episode" id="ep32"><div class="episodehead"><div><p class="epnum">Episode 32</p><h2>Wrong Place, Wrong Time</h2></div><div class="badges"><span class="pill medium">5 medium</span></div></div><p class="meta">09:06.8 · Square captioned export · 3 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:24.2–00:26.8</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 15 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:24.2, 03:15.5, 04:15.0, 04:22.2.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>02:51.8–02:52.5</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Keep the established scar pattern on one cheek through the library reverse shot.</p>
+    <p class="observed"><strong>On screen</strong> Della’s frontal reverse shot shows the established claw scars with a second set on the opposite cheek.</p>
+    <p class="action"><strong>Action</strong> Use the approved one-cheek texture for the entire reverse-shot sequence.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>≈06:52.5 and ≈08:52.5</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Della removes the burned top and remains in her bra and trousers through the interruption. The script and Della Marsh – Bra canvas entry agree.</p>
+    <p class="observed"><strong>On screen</strong> The garment is off in the standing library shot. In the couch shot after the interruption, Della is back in the torn, long-sleeved leather jacket.</p>
+    <p class="action"><strong>Action</strong> Use the post-removal costume and preserve the burn and bite continuity through the interruption.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:30.5–04:31.5</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “I need you...””. The matching speech is estimated at 04:32.6–04:33.2.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>09:04.8–09:06.8</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “DRAMATIC SWELL”. The export goes below −45 dB for the final 2.06 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article></div></section><section class="episode" id="ep33"><div class="episodehead"><div><p class="epnum">Episode 33</p><h2>Three&#x27;s a Crowd</h2></div><div class="badges"><span class="pill medium">3 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">10:26.5 · Square captioned export · 2 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>01:22.2–01:22.8</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 13 sampled spans include stray asterisks, backslashes or both. First occurrences at 01:22.2, 01:23.2, 01:33.5, 01:49.8.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:43.2–08:44.2</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “her to the couch,”. The matching speech is estimated at 08:46.0–08:47.6.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>10:24.6–10:26.5</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “DRAMATIC SWELL”. The export goes below −45 dB for the final 1.89 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Measured" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill low">Low</span><strong>≈ 02:01.8</strong><span>Audio/SFX</span><span class="status">Measured</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Original mix reaches +0.4 dBTP in the decoded export. The time points to the peak area in the review audio.</p>
+    <p class="action"><strong>Action</strong> Check the peak for audible distortion and limit the master to the delivery ceiling.</p>
+    
+    </article></div></section><section class="episode" id="ep34"><div class="episodehead"><div><p class="epnum">Episode 34</p><h2>Stiff Competition</h2></div><div class="badges"><span class="pill medium">3 medium</span></div></div><p class="meta">08:11.3 · Square captioned export · 1 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>00:18.8–00:21.5</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 14 sampled spans include stray asterisks, backslashes or both. First occurrences at 00:18.8, 01:28.0, 01:47.8, 02:02.5.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>04:10.0–04:12.0</strong><span>Subtitles</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Possible early caption for “Jude sighed through his nose as Mack”. The matching speech is estimated at 04:12.4–04:13.8.</p>
+    <p class="action"><strong>Action</strong> Play this section against picture and retime the cue if it clears before the words are spoken.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>≈07:37.5; compare Episode 33’s library fight</strong><span>Picture</span><span class="status">Needs playback</span></div>
+    <p class="expect"><strong>Expected</strong> Ollie remains knocked out through the library aftermath. The sequence gives him no wardrobe change.</p>
+    <p class="observed"><strong>On screen</strong> Ollie’s deep-blue outer layer in the adjacent library sequence gives way to a printed green T-shirt in the aftermath close-up.</p>
+    <p class="action"><strong>Action</strong> Check the punch and floor coverage in sequence, then match Ollie’s approved wardrobe if the close-up changes his shirt.</p>
+    
+    </article></div></section><section class="episode" id="ep35"><div class="episodehead"><div><p class="epnum">Episode 35</p><h2>Kink in the Plan</h2></div><div class="badges"><span class="pill high">1 high</span> <span class="pill medium">4 medium</span> <span class="pill low">1 low</span></div></div><p class="meta">12:06.1 · Square captioned export · 4 confirmed or measured · 2 open</p><div class="findings"><article class="finding" data-sev="high" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill high">High</span><strong>09:08, 11:06.5, and 11:14.4</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> The same dragon stays beside Mack during the approach, reaction, and roar.</p>
+    <p class="observed"><strong>On screen</strong> Poppy is reddish with long horns next to Mack, cuts to a charcoal model with a differently shaped snout and short spikes, then returns to the reddish model for the roar.</p>
+    <p class="action"><strong>Action</strong> Match the courtyard close-up to the approved reddish dragon used in the setup and roar.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>08:36.8–08:38.8</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> Literal formatting markers recur in the captions. 1 sampled spans include stray asterisks, backslashes or both. First occurrences at 08:36.8.</p>
+    <p class="action"><strong>Action</strong> Strip the markers from the caption source, regenerate the burn-in and review every marked span.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Confirmed" data-cat="Picture">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>02:06.5–02:07.5</strong><span>Picture</span><span class="status">Confirmed</span></div>
+    <p class="expect"><strong>Expected</strong> Preserve the one-cheek scar design and distinguish the separate neck injury.</p>
+    <p class="observed"><strong>On screen</strong> Della’s unconscious close-up shows claw marks on both cheeks, including long cuts on the opposite cheek.</p>
+    <p class="action"><strong>Action</strong> Match the approved one-cheek scar design and carry the separate neck injury consistently.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>12:04.0–12:06.1</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    
+    <p class="observed"><strong>Finding</strong> The script ends with “Ominous sting”. The export goes below −45 dB for the final 2.11 seconds, with no distinct post-line hit in that window.</p>
+    <p class="action"><strong>Action</strong> Check placement under the last line. Add or restore the closing cue at the intended beat if it is missing or buried.</p>
+    
+    </article><article class="finding" data-sev="medium" data-status="Needs playback" data-cat="Audio/SFX">
+    <div class="issuehead"><span class="pill medium">Medium</span><strong>11:09–11:16</strong><span>Audio/SFX</span><span class="status">Needs playback</span></div>
+    <p class="expect"><strong>Expected</strong> Poppy’s roar should land on her attack toward Juno, followed by Juno’s reaction and the fall on stone.</p>
+    <p class="observed"><strong>Finding</strong> The strongest non-speech event found in this window is around 11:09–11:11. A source still shows the wide of Poppy roaring at 11:14.4. The samples leave the first visible moment of the roar open.</p>
+    <p class="action"><strong>Action</strong> Verify the onset of the roar, the scream, and the impact against the continuous original before shifting any cues.</p>
+    
+    </article><article class="finding" data-sev="low" data-status="Confirmed" data-cat="Subtitles">
+    <div class="issuehead"><span class="pill low">Low</span><strong>11:16.0</strong><span>Subtitles</span><span class="status">Confirmed</span></div>
+    
+    <p class="observed"><strong>Finding</strong> A standalone opening parenthesis appears before “The shock of it sent Juno.”</p>
+    <p class="action"><strong>Action</strong> Remove the residual markup from the burned-in caption.</p>
+    
+    </article></div></section></main><script>
+const picks=[...document.querySelectorAll('.filters select')];
+const search=document.querySelector('#query');
+const findings=[...document.querySelectorAll('.finding')];
+function filter(){
+  const query=search.value.trim().toLowerCase();
+  let count=0;
+  for(const row of findings){
+    row.hidden=picks.some(p=>p.value&&row.dataset[p.name]!==p.value)||(query&&!row.textContent.toLowerCase().includes(query));
+    if(!row.hidden) count++;
+  }
+  const active=query||picks.some(p=>p.value);
+  for(const ep of document.querySelectorAll('.episode'))ep.hidden=active&&!ep.querySelector('.finding:not([hidden])');
+  document.querySelector('#count').textContent=count+' items shown';
+}
+search.addEventListener('input',filter);picks.forEach(p=>p.addEventListener('change',filter));filter();
+document.querySelector('.nav').addEventListener('click',e=>{if(e.target.tagName!=='A')return;search.value='';picks.forEach(p=>p.value='');filter();});
+</script></body></html>
